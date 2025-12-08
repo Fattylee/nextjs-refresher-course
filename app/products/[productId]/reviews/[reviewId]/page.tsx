@@ -1,4 +1,4 @@
-import React from "react";
+import { notFound } from "next/navigation";
 
 export default async function Reviews({
   params,
@@ -6,6 +6,9 @@ export default async function Reviews({
   params: Promise<{ productId: string; reviewId: string }>;
 }) {
   const { productId, reviewId } = await params;
+  if (parseInt(reviewId) % 2 === 0) {
+    return notFound();
+  }
   return (
     <div>
       Reviews for a particular product
