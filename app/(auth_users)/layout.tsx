@@ -1,5 +1,9 @@
 import React from "react";
 
+export const metadata = {
+  title: "Auth user Page",
+  description: "This is the layout for auth users",
+};
 export default function layout({ children }: { children: React.ReactNode }) {
   return (
     <div>
