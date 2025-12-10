@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Link from "next/link";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,9 +28,12 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <header className="p-10 bg-amber-400 mb-10">
-          This is a Root header
-        </header>
+        <Link href="/">
+          Home
+          <header className="p-10 bg-amber-400 mb-10">
+            This is a Root header
+          </header>
+        </Link>
         {children}
         <footer className="p-10 bg-gray-600 mt-10">
           This is a Root Footer
