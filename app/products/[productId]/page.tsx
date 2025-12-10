@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Counter from "./counter";
 
 type Props = {
@@ -27,6 +28,7 @@ export default async function ProductsDetails({ params }: Props) {
     <>
       <div>Products Details {productId}</div>
       <Counter />
+      <Link href={`/products/${productId}`} />
     </>
   );
 }

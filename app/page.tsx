@@ -3,7 +3,6 @@ import Link from "next/link";
 
 export default function Home() {
   const name = "Fattylee";
-  // generate a random integer between 1 and 100
   let randomInt: string = (Math.floor(Math.random() * 100) + 1).toString();
   randomInt = "/products/" + randomInt;
 
@@ -13,7 +12,7 @@ export default function Home() {
         <h1>What's up</h1>
         <Link
           className="bg-cyan-300 p-2 border-s-2  rounded-2xl hover:border-x-2"
-          href={randomInt}
+          href={`${randomInt}7`}
         >
           Go to product {randomInt} page
         </Link>
@@ -22,6 +21,7 @@ export default function Home() {
         </Link>
         <Link href="/dashboard">Go to Dashboard page</Link>
         <Link href={`/about`}>Go to About page</Link>
+        <Link href={`/products`}>Go to Products page</Link>
         <Image
           className="dark:invert"
           src="/next.svg"
