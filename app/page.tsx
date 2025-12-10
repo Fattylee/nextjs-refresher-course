@@ -3,21 +3,25 @@ import Link from "next/link";
 
 export default function Home() {
   const name = "Fattylee";
+  // generate a random integer between 1 and 100
+  let randomInt: string = (Math.floor(Math.random() * 100) + 1).toString();
+  randomInt = "/products/" + randomInt;
+
   return (
     <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
         <h1>What's up</h1>
         <Link
           className="bg-cyan-300 p-2 border-s-2  rounded-2xl hover:border-x-2"
-          href="/products/123"
+          href={randomInt}
         >
-          Go to product 123 page
+          Go to product {randomInt} page
         </Link>
         <Link href="/products/123/reviews/456">
           Go to review 456 of product 123
         </Link>
         <Link href="/dashboard">Go to Dashboard page</Link>
-        <Link href="/about">Go to About page</Link>
+        <Link href={`/about`}>Go to About page</Link>
         <Image
           className="dark:invert"
           src="/next.svg"
