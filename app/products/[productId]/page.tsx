@@ -7,7 +7,6 @@ type Props = {
   }>;
 };
 const getmetadata = async ({ params }: Props) => {
-  // const productId = (await params).productId;
   const { productId } = await params;
   const res = await new Promise((resolve) =>
     setTimeout(
