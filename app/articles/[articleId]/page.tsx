@@ -1,4 +1,4 @@
-"use client";
+// "use client";
 // ysa"{|>|) => add parentheses around surrounding quotes
 // ds" => delete surrounding quotes
 // yat => yank surrounding tags
@@ -8,17 +8,18 @@
 // yst => surround with tags
 
 import Link from "next/link";
-import { use } from "react";
+// import { use } from "react";
 
-export default function ArticleDetails({
+export default async function ArticleDetails({
   params,
   searchParams,
 }: {
   params: Promise<{ articleId: string }>;
   searchParams: Promise<{ lang?: string }>;
 }) {
-  const { articleId } = use(params);
-  const { lang } = use(searchParams);
+  const { articleId } = await params;
+  const { lang } = await searchParams;
+  await new Promise((resolve) => setTimeout(resolve, 2000, "Auto-resolved"));
   return (
     <>
       <div>ArticleDetails Title: {articleId}</div>
