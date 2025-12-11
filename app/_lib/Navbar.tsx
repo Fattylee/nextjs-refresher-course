@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-const pages = ["home", "about", "dashboard", "products"];
+const pages = ["home", "about", "dashboard", "products", "articles"];
 export default function Navbar() {
   const pathName = usePathname();
   return (
