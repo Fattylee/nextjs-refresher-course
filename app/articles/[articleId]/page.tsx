@@ -19,7 +19,10 @@ export default async function ArticleDetails({
 }) {
   const { articleId } = await params;
   const { lang } = await searchParams;
-  await new Promise((resolve) => setTimeout(resolve, 2000, "Auto-resolved"));
+  // await new Promise((resolve) => setTimeout(resolve, 2000, "Auto-resolved"));
+  if (lang === "fr") {
+    throw new Error("Failed to load article in French");
+  }
   return (
     <>
       <div>ArticleDetails Title: {articleId}</div>
