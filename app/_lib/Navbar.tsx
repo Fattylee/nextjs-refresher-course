@@ -3,7 +3,14 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 
-const pages = ["home", "about", "dashboard", "products", "articles"];
+const pages = [
+  "home",
+  "about",
+  "dashboard",
+  "products",
+  "articles",
+  "complex-dashboard",
+];
 export default function Navbar() {
   const pathName = usePathname();
   const [input, setInput] = useState("");
