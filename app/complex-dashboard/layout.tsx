@@ -1,3 +1,5 @@
+"use client";
+import { useState } from "react";
 import Card from "../(components)/card";
 
 export default function ComplexDashboardLayout({
@@ -5,12 +7,24 @@ export default function ComplexDashboardLayout({
   users,
   revenue,
   notifications,
+  login,
 }: {
   children: React.ReactNode;
   users: React.ReactNode;
   revenue: React.ReactNode;
   notifications: React.ReactNode;
+  login: React.ReactNode;
 }) {
+  const [isloggedIn, setIsLoggedIn] = useState(false);
+
+  if (!isloggedIn) {
+    return (
+      <>
+        <Card>{login}</Card>
+        <button onClick={() => setIsLoggedIn(!isloggedIn)}>Login here</button>
+      </>
+    );
+  }
   return (
     <div className="p-10">
       <div className="text-2xl mb-3.5">{children}</div>
