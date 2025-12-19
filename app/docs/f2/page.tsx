@@ -1,3 +1,3 @@
-export default function F1() {
-  return <div>F1 Page</div>;
+export default function F2() {
+  return <div>F2 Docs Page</div>;
 }
