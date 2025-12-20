@@ -1,7 +1,9 @@
-export default function UsersPageDefault() {
+import Card from "@/app/(components)/card";
+
+export default function UsersSlotPageDefault() {
   return (
     <div>
-      <h1>Users Default</h1>
+      <Card>Users Default</Card>
     </div>
   );
 }
